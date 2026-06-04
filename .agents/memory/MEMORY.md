@@ -1,0 +1,4 @@
+- [Postgres text-array inserts](pg-text-array-inserts.md) — images column is text[] not jsonb; use ARRAY[$1] syntax in raw SQL
+- [Wouter redirect pattern](wouter-redirect.md) — never call setLocation() directly during render; always wrap in useEffect
+- [Orval sub-resource collision](orval-naming.md) — avoid /users/:id/resource and /categories/:id/resource endpoints; use query params on the main resource endpoint instead
+- [Lib typecheck rebuild](lib-typecheck-rebuild.md) — after any lib/db schema change, run typecheck:libs before artifact typechecks or imports will fail with "no exported member"
